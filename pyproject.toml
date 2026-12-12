@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contract-analyzer-fa"
+version = "0.1.0"
+description = "Persian contract clause/risk extraction demo: ماده/بند splitting, keyword clause typing, amount/date/duration extraction, transparent weighted risk score. Rule-based, zero dependencies, CLI + RTL web UI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "AtillAI", email = "info@atillai.ir" },
+]
+keywords = ["persian", "farsi", "contract", "clause-extraction", "risk", "rtl", "rule-based"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Natural Language :: Persian",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+atillai-contract = "contract_analyzer_fa.cli:main"
+
+[project.urls]
+Homepage = "https://atillai.ir"
+Repository = "https://github.com/AtillaAiGroup/contract-analyzer-fa"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
