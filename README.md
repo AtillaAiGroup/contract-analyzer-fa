@@ -10,6 +10,15 @@ Persian explanations. Rule-based, zero dependencies, CLI + RTL web UI.**
 [![Dependencies: none](https://img.shields.io/badge/dependencies-none-orange)](#)
 [![AtillAI](https://img.shields.io/badge/by-AtillAI-orange)](https://atillai.ir)
 
+![Measured demo output on the bundled fictional contract: risk score 45/100 from three weighted signals, clause types detected and values extracted](docs/assets/results.svg)
+
+![Architecture: normalize, split clauses, classify and extract, apply risk rules, render the report](docs/assets/architecture.svg)
+
+*Figures are generated from a real run on the bundled fictional contract
+(risk 45/100, 11 clauses) by
+[`scripts/make_figures.py`](scripts/make_figures.py) — regenerate with
+`pip install -e ".[figures]" && python scripts/make_figures.py`.*
+
 > **Honest scope / دامنه صادقانه:** This is a **rule-based demo** — keyword
 > patterns and regular expressions, **no LLM and no machine learning**. It is
 > **not legal advice** and does not replace a lawyer's review. Every label
